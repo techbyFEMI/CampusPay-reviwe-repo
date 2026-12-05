@@ -1,0 +1,13 @@
+.env
+.env.test
+.env.production.local
+.local-test-accounts.md
+.venv/
+venv/
+campuspay/
+.pytest_cache/
+.coverage
+htmlcov/
+__pycache__/
+*.py[cod]
+acckey.json
